@@ -1,3 +1,5 @@
+# Dati postina Poviglio
+
 coordinate = {
     0: (1,8),
     1: (7,7),
@@ -8,14 +10,27 @@ coordinate = {
     6: (10,2)
 }
 
+x_coor = [1, 7, 4, 3, 10, 15, 10]
+y_coor = [8, 7, 9, 4, 6, 10, 2]
 
+matrice = [
+    [0, 5, 4, 4, 6, 11, 11],   # Nodo 0
+    [5, 0, 5, 5, 6, 12, 6],     # Nodo 1
+    [4, 5, 0, 4, 6, 7, 11],     # Nodo 2
+    [4, 5, 4, 0, 2, 8, 7],      # Nodo 3
+    [6, 6, 6, 2, 0, 5, 5],      # Nodo 4
+    [11, 12, 7, 8, 5, 0, 6],    # Nodo 5
+    [11, 6, 11, 7, 5, 6, 0]]    # Nodo 6
+
+
+# Dati esercizi dizionari
 Marco = {
-    'Matematica': [8, 7,5,9],
+    'Matematica': [8, 7, 5, 9],
     'Italiano': [6, 5, 7],
     'Scienze': [7, 8, 6]
 }
 Sara = {
-    'Matematica': [9, 8, 5,7, 10],
+    'Matematica': [9, 8, 5, 7, 10],
     'Italiano': [7, 8, 7],
     'Storia': [6, 6, 7, 7]
 }
@@ -26,15 +41,7 @@ Luca = {
 }
 
 
-# Matrice dei costi (0 è il nodo di partenza/ritorno)
-matrice6 = [
-    [0, 5, 4, 4, 6, 11, 11],   # Nodo 0
-    [5, 0, 5, 5, 6, 12, 6],     # Nodo 1
-    [4, 5, 0, 4, 6, 7, 11],     # Nodo 2
-    [4, 5, 4, 0, 2, 8, 7],      # Nodo 3
-    [6, 6, 6, 2, 0, 5, 5],      # Nodo 4
-    [11, 12, 7, 8, 5, 0, 6],    # Nodo 5
-    [11, 6, 11, 7, 5, 6, 0]]    # Nodo 6 
+# Altre matrici
 matrice10 = [
     [0, 4, 1, 1, 8, 2, 8, 2, 2, 7] ,
     [4, 0, 5, 3, 9, 6, 9, 6, 4, 8] ,
